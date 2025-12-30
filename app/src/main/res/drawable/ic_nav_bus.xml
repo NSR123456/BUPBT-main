@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Bus body -->
+    <path
+        android:fillColor="#344E41"
+        android:pathData="M4,16c0,0.88 0.39,1.67 1,2.22V20c0,0.55 0.45,1 1,1h1c0.55,0 1,-0.45 1,-1v-1h8v1c0,0.55 0.45,1 1,1h1c0.55,0 1,-0.45 1,-1v-1.78c0.61,-0.55 1,-1.34 1,-2.22V6c0,-3.5 -3.58,-4 -8,-4s-8,0.5 -8,4v10z"/>
+    <!-- Windows -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M5.5,10h13v-4h-13z"/>
+    <!-- Left headlight -->
+    <path
+        android:fillColor="#A3B18A"
+        android:pathData="M6.5,12.5a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3z"/>
+    <!-- Right headlight -->
+    <path
+        android:fillColor="#A3B18A"
+        android:pathData="M17.5,12.5a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3z"/>
+</vector>

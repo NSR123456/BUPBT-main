@@ -1,0 +1,18 @@
+[
+  {
+    "name": "BUP-Uttara",
+    "file": "routes/Route 1.gpx",
+    "distance_km": 0.0,
+    "bus_name": "Bus 1",
+    "bus_times": ["07:30", "09:30"],
+    "live": false
+  },
+  {
+    "name": "BUP-Mirpur12",
+    "file": "routes/BUP2Mirpur11.gpx",
+    "distance_km": 0.0,
+    "bus_name": "Bus 2",
+    "bus_times": ["08:15", "10:15"],
+    "live": false
+  }
+]

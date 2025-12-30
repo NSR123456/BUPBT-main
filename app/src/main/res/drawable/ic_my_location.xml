@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- My location / GPS crosshairs -->
+    <path
+        android:fillColor="#344E41"
+        android:pathData="M12,8c-2.21,0 -4,1.79 -4,4s1.79,4 4,4 4,-1.79 4,-4 -1.79,-4 -4,-4z"/>
+    <path
+        android:fillColor="#344E41"
+        android:pathData="M12,2L12,4.05c3.39,0.49 6.06,3.16 6.55,6.55L22,10.6v2l-3.45,0c-0.49,3.39 -3.16,6.06 -6.55,6.55L12,22.6h-2v-3.45c-3.39,-0.49 -6.06,-3.16 -6.55,-6.55L0,12.6v-2l3.45,0c0.49,-3.39 3.16,-6.06 6.55,-6.55L10,0.6h2zM12,18c3.31,0 6,-2.69 6,-6s-2.69,-6 -6,-6 -6,2.69 -6,6 2.69,6 6,6z"/>
+</vector>

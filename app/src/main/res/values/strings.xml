@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">BUP Bus Tracker</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">BUP Bus Tracker</string>
+    <string name="nav_header_subtitle">Track campus buses in real-time</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Navigation menu -->
+    <string name="menu_home">Map</string>
+    <string name="menu_live_buses">Live Buses</string>
+    <string name="menu_tracking">Start Tracking</string>
+    <string name="menu_tracking_history">Track History</string>
+    <string name="menu_pois">My Places</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_logout">Sign Out</string>
+    <string name="menu_tracking_section">Tracking</string>
+    <string name="menu_more_section">More</string>
+    
+    <!-- Legacy (keep for compatibility) -->
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="title_map_settings">Map Settings</string>
+
+    <string name="tracking_status_idle">Tracking idle</string>
+    <string name="tracking_elapsed_placeholder">Elapsed: --:--</string>
+    <string name="tracking_distance_placeholder">Distance: 0 m</string>
+    <string name="tracking_points_placeholder">Points: 0</string>
+    <string name="tracking_location_header">Current location</string>
+    <string name="tracking_latlon_placeholder">Latitude: --\nLongitude: --</string>
+    <string name="tracking_alt_placeholder">Altitude: --</string>
+    <string name="tracking_speed_placeholder">Speed: --</string>
+    <string name="tracking_direction_placeholder">Direction: --</string>
+    <string name="tracking_sat_placeholder">Satellites: --</string>
+    <string name="tracking_accuracy_placeholder">Accuracy: --</string>
+    <string name="tracking_travelled_placeholder">Travelled: --</string>
+    <string name="tracking_duration_placeholder">Duration: --</string>
+    <string name="tracking_timestamp_placeholder">Timestamp: --</string>
+    <string name="tracking_gps_lock_placeholder">GPS lock: searching…</string>
+    <string name="tracking_name_label">Track name (optional)</string>
+    <string name="tracking_route_label">Route to track</string>
+    <string name="tracking_start">Start</string>
+    <string name="tracking_stop">Stop &amp; Save</string>
+    <string name="tracking_hint">Tracks are saved as GPX 1.1 for GPSLogger compatibility.</string>
+    <string name="tracking_open_last">Open last GPX</string>
+    <string name="tracking_location_placeholder">Waiting for location…</string>
+    <string name="tracking_distance_value">Distance: %1$s</string>
+    <string name="tracking_points_value">Points: %1$d</string>
+    <string name="tracking_elapsed_value">Elapsed: %1$d:%2$02d</string>
+    <string name="tracking_history_title">Saved tracks</string>
+    <string name="tracking_history_empty">No saved tracks yet. Start logging to see your history.</string>
+    <string name="tracking_settings_title">Tracking settings</string>
+    <string name="tracking_logging_to">Logging to:</string>
+    <string name="tracking_frequency_label">Frequency:</string>
+    <string name="tracking_distance_label">Distance:</string>
+    <string name="tracking_file_label">File:</string>
+    <string name="tracking_file_placeholder">--</string>
+    <string name="tracking_route_custom">Custom tracking</string>
+    <string name="tracking_speedometer_label">Speedometer</string>
+    <string name="speed_placeholder">--.- km/h</string>
+    <string name="pref_show_location_title">Show my position</string>
+    <string name="pref_show_location_summary">Toggle the location dot on the home map</string>
+
+    <string name="onboarding_title">Quick setup</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_finish">Select role</string>
+    <string name="onboarding_image_content">Onboarding illustration</string>
+    <string name="onboarding_slide_offline_title">Pre-alpha BUP Bus Tracker</string>
+    <string name="onboarding_slide_offline_body">- Built with open-source libraries\n- Offline map of Dhaka included\n- See routes and your location\n- Add custom POIs\n- Save track history offline\n- Tuned for battery/data use\n- Steady improvements ahead</string>
+    <string name="onboarding_slide_tracking_title">Roles &amp; access</string>
+    <string name="onboarding_slide_tracking_body">- Viewer: follow routes/buses; location optional\n- Volunteer: share live bus location; needs account &amp; location permission\n- Register with name, student ID, email; choose your role next</string>
+    <string name="onboarding_slide_permission_title">Location permission</string>
+    <string name="onboarding_slide_permission_body">- Viewers: grant location to see your own dot on the map; can turn it off in Settings\n- Volunteers: location required to share live position/speed\n- Continue now; choose role next to manage permissions</string>
+
+    <string name="tracking_setting_interval_title">Logging interval (seconds)</string>
+    <string name="tracking_setting_interval_summary">How often to request GPS updates</string>
+    <string name="tracking_setting_distance_title">Minimum distance change (meters)</string>
+    <string name="tracking_setting_distance_summary">Skip updates until this movement is reached</string>
+    <string name="tracking_setting_accuracy_title">Minimum accuracy (meters)</string>
+    <string name="tracking_setting_accuracy_summary">Ignore points with worse accuracy</string>
+</resources>

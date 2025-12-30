@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.tacker.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home">
+        
+        <action
+            android:id="@+id/action_home_to_live_buses"
+            app:destination="@id/nav_live_buses" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_tracking"
+        android:name="com.example.tacker.ui.tracking.TrackingFragment"
+        android:label="@string/menu_tracking"
+        tools:layout="@layout/fragment_tracking" />
+
+    <fragment
+        android:id="@+id/nav_tracking_history"
+        android:name="com.example.tacker.ui.tracking.TrackingHistoryFragment"
+        android:label="@string/menu_tracking_history"
+        tools:layout="@layout/fragment_tracking_history" />
+
+    <fragment
+        android:id="@+id/nav_live_buses"
+        android:name="com.example.tacker.ui.live.LiveBusesFragment"
+        android:label="@string/menu_live_buses"
+        tools:layout="@layout/fragment_live_buses">
+        
+        <argument
+            android:name="route_name"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_pois"
+        android:name="com.example.tacker.ui.pois.PoiFragment"
+        android:label="@string/menu_pois"
+        tools:layout="@layout/fragment_pois" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.tacker.ui.settings.SettingsFragment"
+        android:label="@string/menu_settings">
+
+        <action
+            android:id="@+id/action_nav_settings_to_nav_map_settings"
+            app:destination="@id/nav_map_settings" />
+        <action
+            android:id="@+id/action_nav_settings_to_nav_tracking_settings"
+            app:destination="@id/nav_tracking_settings" />
+        <action
+            android:id="@+id/action_nav_settings_to_nav_error_log"
+            app:destination="@id/nav_error_log" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_map_settings"
+        android:name="com.example.tacker.ui.settings.MapSettingsFragment"
+        android:label="@string/title_map_settings" />
+
+    <fragment
+        android:id="@+id/nav_tracking_settings"
+        android:name="com.example.tacker.ui.settings.TrackingSettingsFragment"
+        android:label="@string/tracking_settings_title" />
+
+    <fragment
+        android:id="@+id/nav_error_log"
+        android:name="com.example.tacker.ui.settings.ErrorLogFragment"
+        android:label="Error Log" />
+
+</navigation>

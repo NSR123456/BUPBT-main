@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group 
+        android:id="@+id/nav_main_group"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_nav_home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_live_buses"
+            android:icon="@drawable/ic_nav_bus"
+            android:title="@string/menu_live_buses" />
+    </group>
+    
+    <item android:title="@string/menu_tracking_section">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_tracking"
+                    android:icon="@drawable/ic_nav_tracking"
+                    android:title="@string/menu_tracking" />
+                <item
+                    android:id="@+id/nav_tracking_history"
+                    android:icon="@drawable/ic_nav_history"
+                    android:title="@string/menu_tracking_history" />
+            </group>
+        </menu>
+    </item>
+    
+    <item android:title="@string/menu_more_section">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_pois"
+                    android:icon="@drawable/ic_nav_poi"
+                    android:title="@string/menu_pois" />
+                <item
+                    android:id="@+id/nav_settings"
+                    android:icon="@drawable/ic_nav_settings"
+                    android:title="@string/menu_settings" />
+            </group>
+        </menu>
+    </item>
+
+</menu>

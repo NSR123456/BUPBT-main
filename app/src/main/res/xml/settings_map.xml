@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <SwitchPreferenceCompat
+        app:key="pref_show_pois"
+        app:title="Show points of interest"
+        app:defaultValue="true"
+        app:summary="Toggle display of POI icons and labels on the map" />
+
+    <SwitchPreferenceCompat
+        app:key="pref_debug_mode"
+        app:title="Debug mode"
+        app:defaultValue="false"
+        app:summary="Show tile/debug overlays for troubleshooting" />
+
+    <SwitchPreferenceCompat
+        app:key="pref_zoom_lock"
+        app:title="Lock zoom to area"
+        app:defaultValue="true"
+        app:summary="Prevent zooming out beyond the offline map area" />
+
+    <SwitchPreferenceCompat
+        app:key="pref_show_location"
+        app:title="@string/pref_show_location_title"
+        app:defaultValue="true"
+        app:summary="@string/pref_show_location_summary" />
+
+</PreferenceScreen>

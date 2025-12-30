@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <Preference
+        app:key="pref_screen_map"
+        app:title="Map settings"
+        app:summary="Map display, POIs, debug, zoom lock" />
+
+    <Preference
+        app:key="pref_screen_tracking"
+        app:title="@string/menu_tracking"
+        app:summary="@string/tracking_settings_title" />
+
+    <Preference
+        app:key="pref_screen_error_log"
+        app:title="Error Log"
+        app:summary="View tracking and upload errors for debugging" />
+
+</PreferenceScreen>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tracking interval options -->
+    <string-array name="tracking_interval_entries">
+        <item>1 second (battery intensive)</item>
+        <item>2 seconds</item>
+        <item>3 seconds (recommended)</item>
+        <item>5 seconds</item>
+        <item>10 seconds</item>
+    </string-array>
+    <string-array name="tracking_interval_values">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+    </string-array>
+
+    <!-- Accuracy filter options -->
+    <string-array name="tracking_accuracy_entries">
+        <item>15 meters (strict)</item>
+        <item>20 meters</item>
+        <item>25 meters (recommended)</item>
+        <item>30 meters</item>
+        <item>50 meters (lenient)</item>
+    </string-array>
+    <string-array name="tracking_accuracy_values">
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+        <item>50</item>
+    </string-array>
+
+    <!-- Minimum distance options -->
+    <string-array name="tracking_distance_entries">
+        <item>3 meters (detailed)</item>
+        <item>5 meters (recommended)</item>
+        <item>8 meters</item>
+        <item>10 meters</item>
+        <item>15 meters (sparse)</item>
+    </string-array>
+    <string-array name="tracking_distance_values">
+        <item>3</item>
+        <item>5</item>
+        <item>8</item>
+        <item>10</item>
+        <item>15</item>
+    </string-array>
+
+    <!-- Maximum speed filter options -->
+    <string-array name="tracking_speed_entries">
+        <item>80 km/h (~22 m/s)</item>
+        <item>100 km/h (~28 m/s)</item>
+        <item>120 km/h (~35 m/s, recommended)</item>
+        <item>150 km/h (~42 m/s)</item>
+        <item>200 km/h (~56 m/s)</item>
+    </string-array>
+    <string-array name="tracking_speed_values">
+        <item>22</item>
+        <item>28</item>
+        <item>35</item>
+        <item>42</item>
+        <item>56</item>
+    </string-array>
+
+    <!-- Stationary threshold options -->
+    <string-array name="tracking_stationary_entries">
+        <item>2 meters (sensitive)</item>
+        <item>3 meters (recommended)</item>
+        <item>5 meters</item>
+        <item>8 meters (lenient)</item>
+    </string-array>
+    <string-array name="tracking_stationary_values">
+        <item>2</item>
+        <item>3</item>
+        <item>5</item>
+        <item>8</item>
+    </string-array>
+
+    <!-- Server upload interval options -->
+    <string-array name="tracking_upload_entries">
+        <item>3 seconds (real-time)</item>
+        <item>5 seconds (recommended)</item>
+        <item>10 seconds</item>
+        <item>15 seconds (battery saver)</item>
+    </string-array>
+    <string-array name="tracking_upload_values">
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+    </string-array>
+
+    <!-- Server upload distance options -->
+    <string-array name="tracking_upload_distance_entries">
+        <item>5 meters (detailed)</item>
+        <item>10 meters (recommended)</item>
+        <item>15 meters</item>
+        <item>25 meters (sparse)</item>
+    </string-array>
+    <string-array name="tracking_upload_distance_values">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>25</item>
+    </string-array>
+</resources>

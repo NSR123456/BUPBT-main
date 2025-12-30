@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        app:title="Location Updates"
+        app:iconSpaceReserved="false">
+
+        <ListPreference
+            app:key="pref_track_interval_seconds"
+            app:title="Update Interval"
+            app:summary="How often to request GPS updates"
+            app:entries="@array/tracking_interval_entries"
+            app:entryValues="@array/tracking_interval_values"
+            app:defaultValue="3"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            app:key="pref_track_min_accuracy"
+            app:title="Minimum Accuracy"
+            app:summary="Reject points with worse accuracy"
+            app:entries="@array/tracking_accuracy_entries"
+            app:entryValues="@array/tracking_accuracy_values"
+            app:defaultValue="25"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="Noise Filtering"
+        app:iconSpaceReserved="false">
+
+        <ListPreference
+            app:key="pref_track_min_distance"
+            app:title="Minimum Distance"
+            app:summary="Minimum movement to record a point"
+            app:entries="@array/tracking_distance_entries"
+            app:entryValues="@array/tracking_distance_values"
+            app:defaultValue="5"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            app:key="pref_track_max_speed"
+            app:title="Maximum Speed"
+            app:summary="Reject GPS spikes above this speed"
+            app:entries="@array/tracking_speed_entries"
+            app:entryValues="@array/tracking_speed_values"
+            app:defaultValue="35"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            app:key="pref_track_skip_stationary"
+            app:title="Skip When Stationary"
+            app:summary="Don't record points when not moving"
+            app:defaultValue="true" />
+
+        <ListPreference
+            app:key="pref_track_stationary_threshold"
+            app:title="Stationary Threshold"
+            app:summary="Movement less than this is considered stationary"
+            app:entries="@array/tracking_stationary_entries"
+            app:entryValues="@array/tracking_stationary_values"
+            app:defaultValue="3"
+            app:dependency="pref_track_skip_stationary"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="Server Upload (Volunteers)"
+        app:iconSpaceReserved="false">
+
+        <ListPreference
+            app:key="pref_track_upload_interval"
+            app:title="Upload Interval"
+            app:summary="Minimum time between server uploads"
+            app:entries="@array/tracking_upload_entries"
+            app:entryValues="@array/tracking_upload_values"
+            app:defaultValue="5"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            app:key="pref_track_upload_min_distance"
+            app:title="Upload Min Distance"
+            app:summary="Minimum movement before uploading"
+            app:entries="@array/tracking_upload_distance_entries"
+            app:entryValues="@array/tracking_upload_distance_values"
+            app:defaultValue="10"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
